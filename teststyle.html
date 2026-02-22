@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Retro Desktop</title>
+
+<style>
+body{
+  margin:0;
+  background:url("xp-wallpaper.jpg") center/cover no-repeat fixed;
+  font-family: Tahoma, Verdana, sans-serif;
+}
+
+/* Taskbar */
+.taskbar{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  height:40px;
+  background:#245edb;
+  color:white;
+  display:flex;
+  align-items:center;
+}
+
+.start{
+  background:#2db300;
+  padding:6px 14px;
+  font-weight:bold;
+  border-radius:4px;
+  margin:4px;
+}
+
+/* Window style */
+.window{
+  width:500px;
+  height:300px;
+  background:#ece9d8;
+  border:3px solid #0a246a;
+  position:absolute;
+  top:100px;
+  left:120px;
+}
+
+.titlebar{
+  background:#0a246a;
+  color:white;
+  padding:5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="window">
+  <div class="titlebar">My Computer</div>
+  <p style="padding:10px;">Put your content here</p>
+</div>
+
+<div class="taskbar">
+  <div class="start">Start</div>
+</div>
+
+</body>
+</html>
